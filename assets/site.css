@@ -179,3 +179,9 @@ a:focus-visible{outline:2px solid var(--acc)}
 .search + section{padding-top:32px}
 .note.foot{margin-top:10px}
 .sources .note{margin:0 0 6px}
+/* calendar: thin inner lines only, no boxes, no outer border (user Dec 18) */
+.cal{gap:0}
+.day,.day.out{border:0;border-radius:0;background:transparent;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.cal > :nth-child(7n+1){border-left:0}
+.day.today{border-color:var(--line)}
+.day.today .n{color:var(--acc);font-weight:700}
