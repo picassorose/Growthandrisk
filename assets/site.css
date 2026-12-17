@@ -52,8 +52,9 @@ a:focus-visible{outline:3px solid var(--amb);outline-offset:2px}
 @media(max-width:900px){.boxes{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){
  .day{min-height:48px;padding:5px}
- .day .ev{font-size:0;padding:0;width:12px;height:12px;border-radius:50%}
- .day .ev small{display:none}
+ .day .ev{font-size:10px;padding:4px 2px;text-align:center;min-height:24px;display:flex;align-items:center;justify-content:center}
+ .day .ev .full{display:none}
+ .day .ev .tk{display:inline}
  .evlist{display:block}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -95,3 +96,11 @@ footer.site .small{margin:0}
 .doc figcaption{font-size:13px;color:var(--mut);padding:4px 6px 0}
 .doc blockquote{margin:10px 0;padding:6px 14px;border-left:4px solid var(--line);color:var(--mut)}
 @media(max-width:600px){.doc th{white-space:normal}.doc table{font-size:14px}}
+
+.ev .tk{display:none}
+.search{margin:4px 0 22px}
+.search input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--cell);color:var(--ink)}
+.search ul{list-style:none;margin:6px 0 0;padding:0;border:1px solid var(--line);border-radius:10px}
+.search li{display:flex;justify-content:space-between;padding:10px 14px;border-bottom:1px solid var(--line)}
+.search li:last-child{border-bottom:0}
+.search li[hidden]{display:none}
