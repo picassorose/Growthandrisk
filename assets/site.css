@@ -108,3 +108,74 @@ footer.site .small{margin:0}
 .allbox{margin:26px 0 8px;border:1px solid var(--line);border-radius:10px;padding:0 14px}
 .allbox summary{cursor:pointer;font-weight:700;font-size:17px;padding:14px 0}
 .allbox[open]{padding-bottom:14px}
+
+/* ===== minimal theme (user chose "1번 미니멀", Dec 17) ===== */
+:root{--bg:light-dark(#ffffff,#0f1012);--ink:light-dark(#17181a,#ededee);--mut:light-dark(#71747a,#9a9da3);--line:light-dark(#ececee,#23252a);--cell:light-dark(#f7f7f8,#17181b);--acc:light-dark(#2b5ce6,#7c9bff);--kr:light-dark(#2b5ce6,#7c9bff);--us:light-dark(#17181a,#ededee);--amb:light-dark(#2b5ce6,#7c9bff);--grn:light-dark(#17181a,#ededee)}
+body{font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic",-apple-system,system-ui,sans-serif;letter-spacing:-.01em;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;padding:0 24px}
+section{padding-block:36px}
+h2{font-size:clamp(19px,2.4vw,22px);font-weight:700;letter-spacing:-.02em;margin:0 0 4px}
+.note{font-size:13px}
+/* header / footer */
+header.site{border-bottom:1px solid var(--line)}
+header.site .wrap{padding-block:28px 20px}
+.brand .name{font-family:inherit;font-weight:800;font-size:clamp(24px,3.4vw,32px);letter-spacing:-.03em}
+.brand .subt{font-size:15px;font-weight:500}
+.notice-short{font-size:13px}
+footer.site{border-top:1px solid var(--line);margin-top:40px}
+footer.site .notice{color:var(--mut)}
+/* search */
+.search{margin:0;padding-top:28px}
+.search input{border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:14px 16px;transition:border-color .15s}
+.search input:focus{outline:none;border-color:var(--acc)}
+.search ul{border-radius:12px;box-shadow:0 6px 24px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.search li a{text-decoration:none;font-weight:600}
+/* calendar */
+.legend{font-size:13px;color:var(--mut)}
+.legend span::before{width:8px;height:8px}
+.cal{gap:2px}
+.cal .dow{font-size:12px;font-weight:600;text-align:center}
+.day{background:transparent;border-radius:8px;border:1px solid var(--line);min-height:84px}
+.day .n{font-size:13px;font-weight:600}
+.day.today{box-shadow:none;border-color:var(--acc)}
+.day.today .n{color:var(--acc)}
+.ev{background:transparent;color:var(--ink);border:1px solid var(--line);border-left:3px solid var(--c);border-radius:4px;font-weight:600;font-size:12px}
+.ev:hover{border-color:var(--acc)}
+.ev small{color:var(--mut);opacity:1}
+.empty-kr{border-left:3px solid var(--kr);background:transparent;font-size:14px;color:var(--mut);padding:4px 12px}
+/* boxes */
+.boxes{gap:40px}
+.box{border-top:0;background:transparent;border-radius:0;padding:0}
+.box h2{font-size:18px;padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.cat{margin-top:16px}
+.cat h3{font-size:12px;font-weight:600;color:var(--mut);letter-spacing:.02em}
+.cat h3::before{width:6px;height:6px}
+.cat li{padding:10px 0}
+.row a{font-weight:600}
+.sc{font-family:inherit;font-weight:700;font-variant-numeric:tabular-nums;color:var(--acc)}
+.sub{font-size:13px}
+.iss{font-size:14px}
+/* folded list */
+.allbox{border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;padding:0}
+.allbox summary{font-size:15px;font-weight:600;list-style:none;display:flex;justify-content:space-between}
+.allbox summary::-webkit-details-marker{display:none}
+.allbox summary::after{content:"+";color:var(--mut);font-weight:400}
+.allbox[open] summary::after{content:"−"}
+.sources h3{font-size:13px;color:var(--mut);font-weight:600}
+.sources ul{font-size:13px}
+/* card pages */
+.crumb a{font-weight:500;color:var(--mut)}
+.doc{line-height:1.75}
+.doc h1{font-weight:800;letter-spacing:-.03em}
+.doc h2{border-top:1px solid var(--line);padding-top:28px;margin-top:40px;font-weight:700}
+.doc a{color:var(--acc)}
+.doc th{background:transparent;color:var(--mut);font-weight:600;font-size:13px;border-bottom:1px solid var(--ink)}
+.doc figure.chart{background:transparent;border:1px solid var(--line)}
+a:focus-visible{outline:2px solid var(--acc)}
+@media(max-width:900px){.boxes{gap:28px}}
+@media(max-width:600px){.wrap{padding:0 18px}.day{min-height:46px}.day .ev{border:0;background:var(--cell);border-left:2px solid var(--c)}}
+
+.search{padding-bottom:0}
+.search + section{padding-top:32px}
+.note.foot{margin-top:10px}
+.sources .note{margin:0 0 6px}
